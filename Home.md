@@ -8,7 +8,14 @@
 <br/>
 <br/>
 <br/>
-<br/>
+
+# Using BFM
+
+When using BFM, one must open command prompt to the location of "BFM.exe" and input a command as follows:
+> BFM.exe [directory] [args /r, /l, and /w %pattern%] [/c %command%]
+
+_For more information about the valid arguments, click here: [Arguments](https://github.com/starflash-studios/BulkFileManager/wiki/Arguments), and for the command replacements, click here: [Commands](https://github.com/starflash-studios/BulkFileManager/wiki/Commands)_
+
 <br/>
 <br/>
 <br/>
@@ -16,3 +23,5 @@
 ***
 
 ## _Useful Links_
++ [https://github.com/starflash-studios/BulkFileManager/wiki/Arguments](https://github.com/starflash-studios/BulkFileManager/wiki/Arguments)
++ [https://github.com/starflash-studios/BulkFileManager/wiki/Commands](https://github.com/starflash-studios/BulkFileManager/wiki/Commands)
