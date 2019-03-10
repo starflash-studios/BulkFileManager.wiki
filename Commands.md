@@ -8,7 +8,7 @@
 <br/>
 <br/>
 
-> After the [arguments](https://github.com/starflash-studios/BulkFileManager/wiki/Arguments) have been set up, BFM allows many ways to get input from the files, whether that be it's name, path, directory, or even extension. To do so, simply add "/c [x]" as your last argument, where [x] is your command, containing any of the bellow offered replacements.
+> After the [arguments](https://github.com/starflash-studios/BulkFileManager/wiki/Arguments) have been set up, BFM allows many ways to get input from the files, whether that be it's name, path, directory, or even extension. To do so, simply add "/c [x]" as your last argument, where [x] is your command, containing any of the below offered replacements.
 
 <br/>
 <br/>
